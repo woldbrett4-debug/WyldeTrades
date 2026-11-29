@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07110c">
+<title>WyldeTrades | Trading Desk</title>
+<style>
+:root{color-scheme:dark;--bg:#070d0a;--panel:#101a14;--line:#285b3e;--green:#42e695;--muted:#a8b8ad;--text:#f3f8f4}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0,#123b28 0,#070d0a 48%);color:var(--text);font:14px Inter,system-ui,sans-serif;min-height:100vh}
+.shell{max-width:1600px;margin:auto;padding:18px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;min-height:100vh}
+.sidebar{background:linear-gradient(160deg,#14251a,#0b130e);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.brand{font-size:25px;font-weight:900;letter-spacing:-1px}.brand span{color:var(--green)}.tagline{color:var(--muted);font-size:11px;margin-top:-8px}
+.nav{display:grid;gap:8px;margin-top:12px}.nav button{background:#0b1510;color:#e8f3eb;border:1px solid #244a34;border-radius:10px;padding:11px 12px;text-align:left;font-weight:650;cursor:pointer}.nav button.active,.nav button:hover{background:#153a27;border-color:#42a66c;color:#fff;box-shadow:0 0 14px #2c9a5a30}
+.side-note{margin-top:auto;border-top:1px solid #ffffff18;padding-top:12px;color:var(--muted);font-size:11px;line-height:1.5}
+.main{min-width:0;display:flex;flex-direction:column;gap:12px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 16px;background:#101a14d9;border:1px solid var(--line);border-radius:14px}.topbar h1{font-size:18px;margin:0}.status{color:var(--green);font-size:12px;font-weight:700}.frame-wrap{background:#0b130e;border:1px solid var(--line);border-radius:15px;overflow:hidden;min-height:calc(100vh - 105px)}iframe{display:block;width:100%;height:calc(100vh - 110px);min-height:850px;border:0;background:#070d0b}
+@media(max-width:850px){.shell{grid-template-columns:1fr;padding:10px}.sidebar{padding:12px}.nav{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:4px}.side-note{display:none}.topbar{padding:11px}.frame-wrap{min-height:calc(100vh - 220px)}iframe{height:calc(100vh - 220px);min-height:950px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+<div class="brand">Wylde<span>Trades</span></div>
+<div class="tagline">SCAN · TRADE · MANAGE</div>
+<nav class="nav" aria-label="Trading modules">
+<button class="active" type="button" onclick="showModule('crypto',this)">₿ Crypto Breakouts</button>
+<button type="button" onclick="showModule('crypto',this)">Ethereum Tracker</button>
+<button type="button" onclick="showModule('crypto',this)">Bullish Momentum</button>
+<button type="button" onclick="showModule('crypto',this)">Breakout Watchlist</button>
+</nav>
+<div class="side-note">Crypto scanner is separate from your stock and penny-stock scanners. Market quotes refresh in the embedded module. No trades are placed automatically; you approve every order.</div>
+</aside>
+<main class="main">
+<header class="topbar"><h1 id="moduleTitle">Crypto Breakout Desk</h1><span class="status">LIVE DATA MODULE</span></header>
+<section class="frame-wrap" aria-label="WyldeTrades crypto dashboard">
+<iframe id="cryptoFrame" src="Crypto_Module.html" title="WyldeTrades live crypto breakout dashboard" loading="eager" allow="clipboard-read; clipboard-write"></iframe>
+</section>
+</main>
+</div>
+<script>
+function showModule(name,button){document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));button.classList.add('active');document.getElementById('moduleTitle').textContent=button.textContent.trim()==='Ethereum Tracker'?'Ethereum Tracker':button.textContent.trim()==='Bullish Momentum'?'Bullish Crypto Momentum':button.textContent.trim()==='Breakout Watchlist'?'Crypto Breakout Watchlist':'Crypto Breakout Desk';document.getElementById('cryptoFrame').contentWindow.location.reload();}
+</script>
+</body>
+</html>
