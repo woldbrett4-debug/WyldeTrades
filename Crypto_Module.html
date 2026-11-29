@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WyldeTrades | Crypto Breakout Desk</title>
+<style>
+:root{color-scheme:dark;--bg:#07090d;--panel:#10141d;--line:#9d2028;--red:#ff3d48;--green:#35d07f;--muted:#a8b0bf;--gold:#f3c969}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 20% 0,#251016 0,#07090d 45%);color:#f4f6fa;font:15px Inter,system-ui,sans-serif;padding:22px}
+main{max-width:1100px;margin:auto}h1{font-size:clamp(28px,5vw,44px);margin:0;color:#fff;text-shadow:0 0 18px #b41f2a}h2{font-size:19px;margin:0 0 12px}h3{font-size:15px;margin:0 0 8px;color:#fff}.sub{color:var(--muted);margin:8px 0 20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.card{background:linear-gradient(145deg,#151923,#0d1017);border:1px solid #76232a;border-radius:14px;padding:16px;box-shadow:0 0 15px #5b151b33}.wide{margin-top:14px}.tag{display:inline-block;border:1px solid #555;border-radius:99px;padding:4px 8px;font-size:11px;color:var(--gold);margin:0 5px 7px 0}.row{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #ffffff12}.row:last-child{border:0}.muted{color:var(--muted)}.green{color:var(--green)}.red{color:#ff6972}.price{font-variant-numeric:tabular-nums;font-weight:700}.levels{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.level{background:#080b11;border:1px solid #29313d;border-radius:9px;padding:9px}.level small{display:block;color:var(--muted);font-size:11px;margin-bottom:4px}.level b{font-size:14px;font-variant-numeric:tabular-nums}.note{font-size:12px;line-height:1.5;color:var(--muted)}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:9px 7px;border-bottom:1px solid #ffffff18;font-variant-numeric:tabular-nums}th{color:var(--muted);font-weight:600}td b{color:#fff}.pill{color:var(--green)}@media(max-width:600px){body{padding:12px}.table-wrap{overflow-x:auto}table{min-width:720px}}
+</style>
+</head>
+<body><main>
+<h1>WyldeTrades Crypto Breakout Desk</h1>
+<p class="sub">ETH accumulation plan • cheap-coin targets • broad-market breakout watchlist</p>
+<div class="grid">
+<section class="card">
+<span class="tag">CORE CRYPTO</span><span class="tag">PUBLIC LISTED</span>
+<h2>Ethereum (ETH)</h2>
+<div class="row"><span class="muted">Reference quote · Nov 29, 2026</span><b class="price">$1,662</b></div>
+<h3 style="margin-top:13px">Staged buy-in zones</h3>
+<div class="row"><span>Zone 1 · starter</span><b>$1,600–$1,630</b></div>
+<div class="row"><span>Zone 2 · add on weakness</span><b>$1,500–$1,550</b></div>
+<div class="row"><span>Zone 3 · deep pullback</span><b>$1,365–$1,450</b></div>
+<div class="row"><span>Breakout entry idea</span><b>&gt;$1,730, then successful retest</b></div>
+<h3 style="margin-top:13px">ETH target ladder</h3>
+<div class="row"><span>Target 1 · Dec 2026</span><b class="green">$1,800</b></div>
+<div class="row"><span>Target 2 · Dec 2026</span><b class="green">$1,950</b></div>
+<div class="row"><span>Target 3 · 2027</span><b class="green">$2,200</b></div>
+<div class="row"><span>Target 4 · 2027</span><b class="green">$2,500</b></div>
+<div class="row"><span>Stretch target · Dec 2027</span><b class="green">$3,000</b></div>
+<p class="note">These are planning levels, not a price forecast or guaranteed support/resistance. Current quote is a snapshot; recheck before placing an order.</p>
+</section>
+<section class="card">
+<span class="tag">LOW-PRICE BREAKOUT WATCH</span><span class="tag">PUBLIC CHECK</span>
+<h2>Cheap crypto entry & target method</h2>
+<p class="note">For each coin, the dashboard calculates a staged entry band 8%–15% below the reference quote, then three profit-taking targets at +25%, +50%, and +100% from the reference quote. These are rule-based watch levels—not technical support or predictions.</p>
+<div class="row"><span>Early alert</span><b>Volume ≥ 1.5× 20-period average + resistance test</b></div>
+<div class="row"><span>Confirmed breakout</span><b>Close above resistance + retest holds</b></div>
+<div class="row"><span>Momentum checks</span><b>RSI &gt; 50 · bullish MACD · higher highs/lows</b></div>
+<div class="row"><span>Risk setting</span><b>Balanced · separate crypto allocation</b></div>
+<div class="row"><span>Execution</span><b class="green">Approval required; no auto-buys</b></div>
+<p class="note">A coin being cheap per token does not mean it is undervalued. Check liquidity, spread, market cap, and token supply before considering an entry.</p>
+</section>
+</div>
+<section class="card wide">
+<h2>Cheap-coin staged buy zones & targets</h2>
+<p class="note">Reference prices shown by Public's crypto page on Nov 29, 2026. Buy zones and targets are calculated from those snapshots; quotes change continuously. Confirm each asset is still available in your Public account before an order.</p>
+<div class="table-wrap"><table><thead><tr><th>Coin</th><th>Ref. price</th><th>Watch buy zone<br><small>−15% to −8%</small></th><th>Target 1<br><small>+25%</small></th><th>Target 2<br><small>+50%</small></th><th>Target 3<br><small>+100%</small></th></tr></thead><tbody id="coins"></tbody></table></div>
+<p class="note">Target percentages are measured from the reference quote, not from the actual fill price. Recalculate all levels from the live quote before trading.</p>
+</section>
+<section class="card wide">
+<h2>All-crypto breakout scanner rules</h2>
+<div class="grid">
+<div><h3 class="green">Early setup alert</h3><p class="note">Unusual volume, tightening range, repeated resistance tests, RSI rising through 50, and bullish MACD turn. This is an early warning only.</p></div>
+<div><h3 class="green">Confirmed breakout alert</h3><p class="note">Candle closes above resistance, volume expands, and price holds the breakout on a retest. Avoid chasing a wick-only spike.</p></div>
+<div><h3>Universe</h3><p class="note">Scan all market-cap tiers, plus dedicated sub-cent and under-$1 lists. Filter to assets currently supported by Public before showing a buy-ready result.</p></div>
+<div><h3>Safety gate</h3><p class="note">No order is placed automatically. Each candidate must pass liquidity/spread checks and receive your explicit approval.</p></div>
+</div>
+</section>
+<p class="note" style="margin:16px 2px">Educational planning tool only. Crypto can lose most or all of its value. Never treat the target ladder as a guarantee. Reference prices: Public.com crypto listings and market quote snapshot, Nov 29, 2026.</p>
+</main>
+<script>
+const coins=[
+{name:"SHIB",price:0.00000352},{name:"PEPE",price:0.00000344},{name:"BONK",price:0.00000208},
+{name:"GALA",price:0.00128},{name:"HBAR",price:0.05005},{name:"ALGO",price:0.0786},
+{name:"POL",price:0.0751},{name:"WIF",price:0.120}
+];
+const fmt=n=>n<0.0001?"$"+n.toFixed(8).replace(/0+$/,"").replace(/\.$/,""):n<1?"$"+n.toFixed(6).replace(/0+$/,"").replace(/\.$/,""):"$"+n.toFixed(4);
+document.getElementById("coins").innerHTML=coins.map(c=>'<tr><td><b>'+c.name+'</b></td><td>'+fmt(c.price)+'</td><td>'+fmt(c.price*.85)+' – '+fmt(c.price*.92)+'</td><td class="pill">'+fmt(c.price*1.25)+'</td><td class="pill">'+fmt(c.price*1.5)+'</td><td class="pill">'+fmt(c.price*2)+'</td></tr>').join("");
+</script>
+</body></html>
