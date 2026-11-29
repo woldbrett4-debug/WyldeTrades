@@ -44,7 +44,7 @@ main{max-width:1100px;margin:auto}h1{font-size:clamp(28px,5vw,44px);margin:0;col
 </div>
 <section class="card wide">
 <h2>Cheap-coin staged buy zones & targets</h2>
-<p class="note">Reference prices shown by Public's crypto page on Nov 29, 2026. Buy zones and targets are calculated from those snapshots; quotes change continuously. Confirm each asset is still available in your Public account before an order.</p>
+<p class="note">Reference quotes refreshed Nov 29, 2026 from public market data sources; they may differ by exchange and are not confirmed Public execution quotes. Buy zones and targets are calculated from those snapshots; quotes change continuously. Confirm each asset is still available in your Public account before an order.</p>
 <div class="table-wrap"><table><thead><tr><th>Coin</th><th>Ref. price</th><th>Watch buy zone<br><small>−15% to −8%</small></th><th>Target 1<br><small>+25%</small></th><th>Target 2<br><small>+50%</small></th><th>Target 3<br><small>+100%</small></th></tr></thead><tbody id="coins"></tbody></table></div>
 <p class="note">Target percentages are measured from the reference quote, not from the actual fill price. Recalculate all levels from the live quote before trading.</p>
 </section>
@@ -75,9 +75,9 @@ main{max-width:1100px;margin:auto}h1{font-size:clamp(28px,5vw,44px);margin:0;col
 </main>
 <script>
 const coins=[
-{name:"SHIB",price:0.00000352},{name:"PEPE",price:0.00000344},{name:"BONK",price:0.00000208},
-{name:"GALA",price:0.00128},{name:"HBAR",price:0.05005},{name:"ALGO",price:0.0786},
-{name:"POL",price:0.0751},{name:"WIF",price:0.120}
+{name:"SHIB",price:0.000003559},{name:"PEPE",price:0.000003342},{name:"BONK",price:0.000002101},
+{name:"GALA",price:0.001325},{name:"HBAR",price:0.05295},{name:"ALGO",price:0.07693},
+{name:"POL",price:0.0751},{name:"WIF",price:0.1352}
 ];
 const fmt=n=>n<0.0001?"$"+n.toFixed(8).replace(/0+$/,"").replace(/\.$/,""):n<1?"$"+n.toFixed(6).replace(/0+$/,"").replace(/\.$/,""):"$"+n.toFixed(4);
 document.getElementById("coins").innerHTML=coins.map(c=>'<tr><td><b>'+c.name+'</b></td><td>'+fmt(c.price)+'</td><td>'+fmt(c.price*.85)+' – '+fmt(c.price*.92)+'</td><td class="pill">'+fmt(c.price*1.25)+'</td><td class="pill">'+fmt(c.price*1.5)+'</td><td class="pill">'+fmt(c.price*2)+'</td></tr>').join("");
